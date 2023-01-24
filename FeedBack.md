@@ -1,0 +1,5 @@
+Voor deze opdracht had ik de feedback gekregen dat er misschien een inlog scherm moest zijn zodat je weet dat je op een pagina terecht zou komen die speciaal voor jou bedoeld is. Hiervoor had ik zelf al een versie gemaakt maar daar was ik niet tevreden mee aangezien ik het niet echt vond passen bij de rest en het gewoon een beetje raar aanvoelden.
+
+![](https://cdn.discordapp.com/attachments/793090681010257933/1067474155097833514/Screenshot_2023-01-24_170052.jpg)
+
+Hierboven staat een voorbeeld van het login scherm dat ik er uiteindelijk van heb gemaakt. Dit inlog scherm ziet er al veel beter uit dan het vorige inlog scherm wat ik heb gemaakt omdat ik toen niet wist hoe je bijvoorbeeld text forms kunt stylen. In dit text form heb je dan ook wat mooiere kleuren op bijvoorbeeld een hover en kan je makkelijker zien welk veld je geselecteerd hebt. Ik heb ook gewerkt aan een registratie scherm alleen staat die nu op deze versie uit omdat ik hem nog niet helemaal lekker werkend had. Verder zit er ook nog niet veel javascript in.
